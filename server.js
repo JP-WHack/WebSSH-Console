@@ -175,7 +175,6 @@ wss.on('connection', (ws) => {
             }
 
         } catch (e) {
-            // Parse error
         }
     });
 
