@@ -1,6 +1,6 @@
 # WebSSH Console
 
-> ブラウザだけで動く SSH ターミナル。ファイルアップロードつき。
+> インストール不要、ブラウザだけで動くファイル転送つき SSH ターミナル。
 
 `Node.js`&nbsp;&nbsp;`xterm.js`&nbsp;&nbsp;`MIT`
 
